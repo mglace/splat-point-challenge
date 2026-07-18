@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "postal-mime": "npm:postal-mime@2.2.7",
+    "luxon": "npm:luxon@3.7.2",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.45.4"
+  }
+}

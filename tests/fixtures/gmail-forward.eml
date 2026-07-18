@@ -1,0 +1,37 @@
+Delivered-To: submit@splats.example.com
+Received: by mail.gmail.com
+From: Jamie Rivera <jamie.rivera@gmail.com>
+Date: Mon, 14 Jul 2026 19:42:11 -0400
+Subject: Fwd: Your Orangetheory Workout Summary
+To: submit@splats.example.com
+Content-Type: multipart/alternative; boundary="000000000000abc123"
+MIME-Version: 1.0
+
+--000000000000abc123
+Content-Type: text/plain; charset="UTF-8"
+
+---------- Forwarded message ---------
+From: Orangetheory Fitness <no-reply@orangetheoryfitness.com>
+Date: Mon, Jul 14, 2026 at 7:15 PM
+Subject: Your Workout Summary
+To: Jamie Rivera <jamie.rivera@gmail.com>
+
+YOUR WORKOUT SUMMARY
+
+Studio: OTF Downtown Loop
+Class Date: July 14, 2026
+
+SPLAT POINTS
+18
+
+TOTAL CALORIES BURNED
+612
+
+Great job pushing into the orange zone today!
+
+--000000000000abc123
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr">---------- Forwarded message ---------<br>From: <b>Orangetheory Fitness</b><br>SPLAT POINTS 18<br>Class Date: July 14, 2026</div>
+
+--000000000000abc123--

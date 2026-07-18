@@ -1,0 +1,25 @@
+project_id = "splat-points-leaderboard"
+import_map = "./functions/import_map.json"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[functions.submit-email]
+# Mailgun can't produce a Supabase-signed JWT; auth here is the Mailgun
+# webhook signature, verified inside the function itself.
+verify_jwt = false
+
+# daily-digest and window-wrapup are cron-only (see
+# supabase/migrations/20260717000002_cron_schedules.sql) and keep the
+# default verify_jwt = true so pg_cron's Bearer service-role-key call is
+# the only thing that can invoke them — otherwise, with verify_jwt off,
+# anyone with the function URL could force-trigger a digest/wrap-up send.
